@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IDC Restriction - Copy Anything Sweetheart</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-box" id="logoBox" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+            <rect x="4" y="10" width="16" height="11" fill="#FFFDF5" />
+            <path d="M8 10V6.5a4 4 0 0 1 7.6-1.7" />
+            <line x1="12" y1="14" x2="12" y2="17" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="title-tech" id="techTitleMount"></div>
+          <p class="subtitle" id="statusText">Copy Anything Sweetheart</p>
+        </div>
+      </div>
+      <span class="badge" id="statusBadge">ON</span>
+    </header>
+
+    <section class="card card-site" id="siteCard">
+      <div class="row">
+        <div class="label-group">
+          <span class="label">THIS WEBSITE</span>
+          <span class="host" id="currentHost">Loading...</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="siteToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="row">
+        <div class="label-group">
+          <span class="label">ENABLE BY DEFAULT</span>
+          <span class="hint">Force select &amp; copy everywhere</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="globalToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="row">
+        <div class="label-group">
+          <span class="label">UNLOCK SHORTCUTS</span>
+          <span class="hint">Force Ctrl+C, Ctrl+X, Ctrl+A</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="shortcutsToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <div class="actions-row">
+      <a
+        href="https://ko-fi.com/byfarukabdulla"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="donate-btn"
+      >DONATE</a>
+      <button class="reset-btn" id="resetBtn" title="Clear per-site overrides">RESET RULES</button>
+    </div>
+
+    <div class="credit-row">
+      <span class="credit-pill">Made by Faruk With Love &#10084;</span>
+    </div>
+  </div>
+  <script src="techtext.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
