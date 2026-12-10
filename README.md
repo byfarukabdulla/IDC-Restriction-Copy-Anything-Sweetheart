@@ -6,6 +6,7 @@
 
 **Websites locking down basic text selection? *IDC. Copy anything, sweetheart.***
 
+[![Download ZIP](https://img.shields.io/badge/Download-Extension_ZIP-A3E635?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=000000)](https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart/releases/latest/download/IDC-Restriction-v1.0.0.zip)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-FFE600?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=000000)](manifest.json)
 [![100% Local](https://img.shields.io/badge/Privacy-100%25_Local-A3E635?style=for-the-badge&labelColor=000000)](#-privacy--zero-tracking)
 [![Open Source](https://img.shields.io/badge/Open-Source-FF6B6B?style=for-the-badge&labelColor=000000)](https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart)
@@ -60,15 +61,14 @@ content-main.js (MAIN world)
 
 ---
 
-## 🚀 Install (Load Unpacked)
+## 🚀 Install (1-Click Download, No Git Needed)
 
-1. **Clone or download** this repository:
-   ```bash
-   git clone https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart.git
-   ```
-2. Open Chrome and navigate to **`chrome://extensions`**.
-3. Turn on **Developer mode** (top-right corner).
-4. Click **Load unpacked** and select the project folder.
+1. **Download the extension ZIP** directly from the latest release:
+   👉 **[Download IDC-Restriction-v1.0.0.zip](https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart/releases/latest/download/IDC-Restriction-v1.0.0.zip)**
+2. **Extract** the `.zip` folder anywhere on your computer.
+3. Open Chrome and navigate to **`chrome://extensions`**.
+4. Turn on **Developer mode** (top-right corner).
+5. Click **Load unpacked** and select the extracted folder.
 
 ---
 
