@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IDC Restriction — Copy Anything</title>
+  <title>IDC Restriction — Copy Anything Sweetheart</title>
   <style>
     *,
     *::before,
@@ -13,136 +13,686 @@
       padding: 0;
     }
 
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      background: #fffdf5;
-      color: #000000;
-      font-family: "Space Grotesk", "Arial Black", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    :root {
+      --bg: #fffdf5;
+      --yellow: #ffe600;
+      --lime: #a3e635;
+      --coral: #ff6b6b;
+      --sky: #e0f2fe;
+      --ink: #000000;
+      --white: #ffffff;
     }
 
-    .wrap {
-      width: 100%;
-      max-width: 520px;
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Space Grotesk", "Arial Black", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.45;
+      padding: 20px 16px 48px;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      gap: 16px;
+      gap: 28px;
     }
 
-    .banner {
-      width: 100%;
-      background: #ffe600;
-      border: 3px solid #000000;
-      box-shadow: 6px 6px 0 #000000;
-      padding: 20px 22px;
+    /* Navbar */
+    .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
+      background: var(--yellow);
+      border: 3px solid var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 12px 16px;
       flex-wrap: wrap;
     }
 
-    .title {
-      font-size: 26px;
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-logo {
+      width: 36px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--lime);
+      border: 2.5px solid var(--ink);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .nav-title {
+      font-size: 16px;
       font-weight: 900;
-      letter-spacing: -0.02em;
-      line-height: 1.1;
+      letter-spacing: 0.02em;
       text-transform: uppercase;
     }
 
-    .download-btn {
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons */
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 8px;
       text-decoration: none;
-      background: #a3e635;
-      color: #000000;
-      border: 3px solid #000000;
-      box-shadow: 4px 4px 0 #000000;
-      font-size: 14px;
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      font-size: 13px;
       font-weight: 900;
       letter-spacing: 0.04em;
-      padding: 10px 18px;
+      text-transform: uppercase;
+      padding: 10px 16px;
+      cursor: pointer;
+      transition: transform 0.1s, box-shadow 0.1s, background 0.1s;
+    }
+
+    .btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0 var(--ink);
+    }
+
+    .btn-lime {
+      background: var(--lime);
+    }
+    .btn-lime:hover {
+      background: #bef264;
+    }
+
+    .btn-white {
+      background: var(--white);
+    }
+    .btn-white:hover {
+      background: var(--sky);
+    }
+
+    .btn-coral {
+      background: var(--coral);
+    }
+    .btn-coral:hover {
+      background: #ff5252;
+    }
+
+    .btn-sm {
+      font-size: 11px;
+      padding: 7px 12px;
+      border-width: 2.5px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--white);
+      border: 3px solid var(--ink);
+      box-shadow: 7px 7px 0 var(--ink);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--sky);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 10px;
+      text-transform: uppercase;
+    }
+
+    .hero-tech {
+      width: 100%;
+      height: 86px;
+      background: var(--yellow);
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      overflow: hidden;
+    }
+
+    .tech-text {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .tech-text-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-sub {
+      font-size: 16px;
+      font-weight: 600;
+      color: #18181b;
+      max-width: 720px;
+    }
+
+    .hero-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 4px;
+    }
+
+    /* Section Heading */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      display: inline-block;
+      background: var(--yellow);
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      padding: 6px 14px;
+      font-size: 16px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    /* Features Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 3px solid var(--ink);
+      box-shadow: 5px 5px 0 var(--ink);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 900;
+      background: var(--lime);
+      border: 2px solid var(--ink);
+      padding: 2px 8px;
+    }
+
+    .card:nth-child(2n) .card-badge {
+      background: var(--sky);
+    }
+
+    .card:nth-child(3n) .card-badge {
+      background: var(--yellow);
+    }
+
+    .card h3 {
+      font-size: 15px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .card p {
+      font-size: 13px;
+      font-weight: 500;
+      color: #27272a;
+    }
+
+    /* Install Steps */
+    .steps {
+      background: var(--sky);
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .step {
+      background: var(--white);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .step-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 900;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      align-self: flex-start;
+      padding: 2px 8px;
+    }
+
+    .step strong {
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .step span {
+      font-size: 12px;
+      color: #27272a;
+      font-weight: 600;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: #f4f4f5;
+      border: 1.5px solid var(--ink);
+      padding: 1px 5px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    /* Promo & Footer */
+    .footer {
+      border-top: 3px solid var(--ink);
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+    }
+
+    .promo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      background: var(--yellow);
+      color: var(--ink);
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 900;
+      padding: 9px 16px;
       text-transform: uppercase;
       transition: transform 0.1s, box-shadow 0.1s, background 0.1s;
     }
 
-    .download-btn:hover {
-      background: #bef264;
+    .promo-badge:hover {
+      background: var(--lime);
     }
 
-    .download-btn:active {
+    .promo-badge:active {
       transform: translate(2px, 2px);
-      box-shadow: 2px 2px 0 #000000;
+      box-shadow: 2px 2px 0 var(--ink);
     }
 
-    .os-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      text-decoration: none;
-      background: #ffffff;
-      color: #000000;
-      border: 2.5px solid #000000;
-      box-shadow: 3px 3px 0 #000000;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 6px 12px;
-      transition: transform 0.1s, box-shadow 0.1s;
-    }
-
-    .os-badge:hover {
-      background: #e0f2fe;
-    }
-
-    .os-badge:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0 #000000;
-    }
-
-    .os-dot {
-      width: 10px;
-      height: 10px;
-      background: #ff6b6b;
-      border: 2px solid #000000;
+    .promo-dot {
+      width: 11px;
+      height: 11px;
+      background: var(--coral);
+      border: 2px solid var(--ink);
+      flex-shrink: 0;
     }
 
     .credit {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12px;
-      font-weight: 800;
-      color: #000000;
+      font-size: 13px;
+      font-weight: 900;
+      background: var(--white);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      padding: 6px 14px;
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <section class="banner">
-      <h1 class="title">Copy Anything</h1>
-      <a
-        class="download-btn"
-        href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart/releases/latest/download/IDC-Restriction-v1.0.0.zip"
-      >
-        Download
-      </a>
+  <div class="container">
+    <nav class="nav">
+      <div class="nav-brand">
+        <div class="nav-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+            <rect x="4" y="10" width="16" height="11" fill="#FFFDF5" />
+            <path d="M8 10V6.5a4 4 0 0 1 7.6-1.7" />
+            <line x1="12" y1="14" x2="12" y2="17" />
+          </svg>
+        </div>
+        <span class="nav-title">IDC Restriction</span>
+      </div>
+      <div class="nav-actions">
+        <a
+          class="btn btn-white btn-sm"
+          href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub</a>
+        <a
+          class="btn btn-lime btn-sm"
+          href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart/releases/latest/download/IDC-Restriction-v1.0.0.zip"
+        >Download v1.0.0</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="hero-tag">Manifest V3 • 100% Local • Open Source</span>
+      <div class="hero-tech" id="heroTechMount"></div>
+      <p class="hero-sub">
+        Started as a small personal annoyance while collecting data online—websites blocking right-click, text selection, and <code>Ctrl+C</code>. So I built this open-source extension and named it <strong>Sweetheart</strong> to mock every website that tries to lock down your screen.
+      </p>
+      <div class="hero-cta">
+        <a
+          class="btn btn-lime"
+          href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart/releases/latest/download/IDC-Restriction-v1.0.0.zip"
+        >Download Extension (.zip)</a>
+        <a
+          class="btn btn-white"
+          href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart"
+          target="_blank"
+          rel="noopener noreferrer"
+        >View Source</a>
+        <a
+          class="btn btn-coral"
+          href="https://ko-fi.com/byfarukabdulla"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Donate on Ko-fi</a>
+      </div>
     </section>
 
-    <a
-      class="os-badge"
-      href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <span class="os-dot" aria-hidden="true"></span>
-      OPEN SOURCE ON GITHUB
-    </a>
+    <div class="section-head">
+      <h2 class="section-title">What It Unlocks</h2>
+    </div>
 
-    <p class="credit">Made by Faruk With Love ❤️</p>
-  </main>
+    <section class="grid">
+      <article class="card">
+        <span class="card-badge">CSS OVERRIDE</span>
+        <h3>Force Text Selection</h3>
+        <p>Overrides <code>user-select: none</code>—including <code>#id</code>-scoped rules, inline <code>!important</code> styles, and Shadow DOM locks.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge">CAPTURE PHASE</span>
+        <h3>Unlock Copy &amp; Cut</h3>
+        <p>Intercepts <code>copy</code>, <code>cut</code>, <code>selectstart</code>, <code>dragstart</code>, and <code>selectionchange</code> before page scripts can cancel them.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge">MAIN WORLD</span>
+        <h3>Bypass JS Traps</h3>
+        <p>Neutralizes <code>preventDefault()</code> on <code>mousedown</code> and <code>pointerdown</code> so even SPA chat bubbles and custom cards stay selectable.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge">CONTEXT MENU</span>
+        <h3>Restore Right-Click</h3>
+        <p>Re-enables the native browser right-click menu on pages that try to disable or hijack it.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge">SHORTCUTS</span>
+        <h3>Force Ctrl+C / X / A</h3>
+        <p>Keeps standard copy, cut, and select-all keyboard shortcuts working even when sites intercept keydown events.</p>
+      </article>
+
+      <article class="card">
+        <span class="card-badge">ZERO TRACKING</span>
+        <h3>100% Local Privacy</h3>
+        <p>Uses <code>chrome.storage.local</code> only—no Google sync, no external requests, no analytics, and zero data leaves your browser.</p>
+      </article>
+    </section>
+
+    <section class="steps">
+      <h2 class="section-title" style="align-self: flex-start; background: #fff;">Install in 3 Steps</h2>
+      <div class="step-list">
+        <div class="step">
+          <span class="step-num">STEP 01</span>
+          <strong>Download &amp; Extract</strong>
+          <span>Grab <code>IDC-Restriction-v1.0.0.zip</code> using the Download button above and unzip it.</span>
+        </div>
+        <div class="step">
+          <span class="step-num">STEP 02</span>
+          <strong>Open Extensions</strong>
+          <span>Go to <code>chrome://extensions</code> in Chrome and turn on <strong>Developer mode</strong>.</span>
+        </div>
+        <div class="step">
+          <span class="step-num">STEP 03</span>
+          <strong>Load Unpacked</strong>
+          <span>Click <strong>Load unpacked</strong>, pick the extracted folder, and copy anything.</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <a
+        id="promoBadge"
+        class="promo-badge"
+        href="https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="promo-dot" aria-hidden="true"></span>
+        <span>OPEN SOURCE • STAR ON GITHUB</span>
+      </a>
+
+      <p class="credit">Made by Faruk With Love ❤️</p>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      const mount = document.getElementById('heroTechMount');
+      if (!mount) return;
+      const canvas = document.createElement('canvas');
+      canvas.className = 'tech-text-canvas';
+      mount.classList.add('tech-text');
+      mount.appendChild(canvas);
+      const ctx = canvas.getContext('2d');
+      const scratch = document.createElement('canvas').getContext('2d');
+      if (!ctx || !scratch) return;
+
+      const text = 'COPY ANYTHING';
+      const SPRING = 320;
+      const approach = (c, t, dt, s) => c + (t - c) * (1 - Math.exp(-dt / s));
+      let w = 1, h = 1, dpr = 1, raf = 0, last = performance.now(), clock = 0, pulse = 0;
+      let glyphs = [], word = null, dragging = -1, placed = false;
+      const pointer = { x: 0, y: 0, inside: false };
+      const grab = { x: 0, y: 0 };
+      const lens = { x: 0, y: 0 };
+      const frame = { x1: 0, y1: 0, x2: 0, y2: 0, alpha: 0, index: -1 };
+      const kicks = [];
+
+      const setFont = (c, sz) => {
+        c.font = `900 ${sz}px "Space Grotesk", "Arial Black", sans-serif`;
+        c.textAlign = 'left';
+        c.textBaseline = 'alphabetic';
+      };
+
+      const makeSprite = (view, g, stroke) => {
+        const pad = 6, left = g.box.x1 - pad, top = g.box.y1 - pad;
+        const img = document.createElement('canvas');
+        img.width = Math.max(1, Math.ceil((g.box.x2 - g.box.x1 + pad * 2) * dpr));
+        img.height = Math.max(1, Math.ceil((g.box.y2 - g.box.y1 + pad * 2) * dpr));
+        const c = img.getContext('2d');
+        c.setTransform(dpr, 0, 0, dpr, -left * dpr, -top * dpr);
+        setFont(c, view.size);
+        if (stroke) {
+          c.lineJoin = 'round';
+          c.lineWidth = 3;
+          c.strokeStyle = '#000';
+          c.setLineDash([4, 2]);
+          c.strokeText(g.char, g.x, view.baseline);
+          c.setLineDash([]);
+          c.globalCompositeOperation = 'destination-out';
+          c.fillText(g.char, g.x, view.baseline);
+        } else {
+          c.fillStyle = '#000';
+          c.fillText(g.char, g.x, view.baseline);
+        }
+        return { image: img, left, top };
+      };
+
+      const layout = () => {
+        w = Math.max(1, mount.clientWidth);
+        h = Math.max(1, mount.clientHeight);
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        setFont(scratch, 56);
+        let m = scratch.measureText(text);
+        const fit = Math.min(1, (w * 0.9) / Math.max(m.actualBoundingBoxLeft + m.actualBoundingBoxRight, 1), (h * 0.66) / Math.max(m.actualBoundingBoxAscent + m.actualBoundingBoxDescent, 1));
+        const size = 56 * fit;
+        setFont(scratch, size);
+        m = scratch.measureText(text);
+        const iw = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+        const ih = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent;
+        const x = (w - iw) / 2 + m.actualBoundingBoxLeft;
+        const baseline = (h - ih) / 2 + m.actualBoundingBoxAscent;
+        word = { size, baseline, left: x - m.actualBoundingBoxLeft, right: x + m.actualBoundingBoxRight, top: baseline - m.actualBoundingBoxAscent, bottom: baseline + m.actualBoundingBoxDescent };
+        glyphs = [];
+        let pref = '';
+        Array.from(text).forEach((ch, i) => {
+          pref += ch;
+          const own = scratch.measureText(ch);
+          const gx = x + scratch.measureText(pref).width - own.width;
+          if (!ch.trim()) return;
+          const base = { char: ch, x: gx, box: { x1: gx - own.actualBoundingBoxLeft, y1: baseline - own.actualBoundingBoxAscent, x2: gx + own.actualBoundingBoxRight, y2: baseline + own.actualBoundingBoxDescent } };
+          glyphs.push({ ...base, offset: { x: 0, y: 0 }, velocity: { x: 0, y: 0 }, outline: 0, index: i, fill: makeSprite(word, base, false), dashes: makeSprite(word, base, true) });
+        });
+      };
+
+      const glyphAt = (px, py) => {
+        if (!word || py < word.top - 18 || py > word.bottom + 18) return -1;
+        let best = -1, bd = Infinity;
+        glyphs.forEach((g, i) => {
+          const d = px < g.box.x1 + g.offset.x ? g.box.x1 + g.offset.x - px : px > g.box.x2 + g.offset.x ? px - (g.box.x2 + g.offset.x) : 0;
+          if (d < bd) { bd = d; best = i; }
+        });
+        return bd < 24 ? best : -1;
+      };
+
+      const tick = (now) => {
+        raf = 0;
+        const dt = Math.min(0.05, Math.max(0.001, (now - last) / 1000));
+        last = now;
+        clock += dt;
+        pulse += dt;
+        const sweeping = !pointer.inside && dragging < 0;
+        const tx = sweeping ? word.left + (word.right - word.left) * (0.5 - 0.5 * Math.cos(clock * 0.55)) : pointer.x;
+        const ty = sweeping ? word.top + (word.bottom - word.top) * 0.5 : pointer.y;
+        if (!placed) { lens.x = tx; lens.y = ty; placed = true; }
+        lens.x = approach(lens.x, tx, dt, pointer.inside ? 0.05 : 0.22);
+        lens.y = approach(lens.y, ty, dt, pointer.inside ? 0.05 : 0.22);
+
+        const damp = 2 * Math.sqrt(SPRING) * 0.616;
+        for (let k = kicks.length - 1; k >= 0; k--) {
+          if (kicks[k].at <= pulse) {
+            if (glyphs[kicks[k].i]) glyphs[kicks[k].i].velocity.y -= kicks[k].v;
+            kicks.splice(k, 1);
+          }
+        }
+        glyphs.forEach((g, i) => {
+          if (i === dragging) {
+            g.offset.x = approach(g.offset.x, pointer.x - grab.x, dt, 0.03);
+            g.offset.y = approach(g.offset.y, pointer.y - grab.y, dt, 0.03);
+            g.velocity.x = g.velocity.y = 0;
+            return;
+          }
+          g.velocity.x += (-SPRING * g.offset.x - damp * g.velocity.x) * dt;
+          g.velocity.y += (-SPRING * g.offset.y - damp * g.velocity.y) * dt;
+          g.offset.x += g.velocity.x * dt;
+          g.offset.y += g.velocity.y * dt;
+        });
+
+        const focus = dragging >= 0 ? dragging : glyphAt(lens.x, lens.y);
+        if (focus >= 0) {
+          const g = glyphs[focus];
+          const bx1 = g.box.x1 + g.offset.x - 5, by1 = g.box.y1 + g.offset.y - 5, bx2 = g.box.x2 + g.offset.x + 5, by2 = g.box.y2 + g.offset.y + 5;
+          if (frame.index < 0 || frame.alpha < 0.02) { frame.x1 = bx1; frame.y1 = by1; frame.x2 = bx2; frame.y2 = by2; }
+          const gl = focus === dragging ? 0.02 : 0.08;
+          frame.x1 = approach(frame.x1, bx1, dt, gl);
+          frame.y1 = approach(frame.y1, by1, dt, gl);
+          frame.x2 = approach(frame.x2, bx2, dt, gl);
+          frame.y2 = approach(frame.y2, by2, dt, gl);
+          frame.index = focus;
+        }
+        frame.alpha = approach(frame.alpha, focus >= 0 ? 1 : 0, dt, 0.1);
+
+        ctx.setTransform(1, 0, 0, 1, 0, 0);
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        glyphs.forEach((g, i) => {
+          g.outline = approach(g.outline, i === focus && i !== dragging ? 1 : 0, dt, 0.09);
+          ctx.globalAlpha = 1 - g.outline;
+          ctx.drawImage(g.fill.image, Math.round((g.fill.left + g.offset.x) * dpr), Math.round((g.fill.top + g.offset.y) * dpr));
+          ctx.globalAlpha = g.outline;
+          ctx.drawImage(g.dashes.image, Math.round((g.dashes.left + g.offset.x) * dpr), Math.round((g.dashes.top + g.offset.y) * dpr));
+        });
+        ctx.globalAlpha = 1;
+        if (frame.alpha > 0.01) {
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          ctx.strokeStyle = '#000';
+          ctx.fillStyle = '#000';
+          ctx.globalAlpha = 0.65 * frame.alpha;
+          ctx.strokeRect(frame.x1, frame.y1, frame.x2 - frame.x1, frame.y2 - frame.y1);
+          ctx.globalAlpha = frame.alpha;
+          for (const [cx, cy] of [[frame.x1, frame.y1], [frame.x2, frame.y1], [frame.x2, frame.y2], [frame.x1, frame.y2]]) {
+            ctx.fillRect(cx - 2.5, cy - 2.5, 5, 5);
+          }
+          ctx.globalAlpha = 1;
+        }
+        raf = requestAnimationFrame(tick);
+      };
+
+      const loc = (e) => { const r = mount.getBoundingClientRect(); pointer.x = e.clientX - r.left; pointer.y = e.clientY - r.top; };
+      mount.addEventListener('pointermove', (e) => { loc(e); pointer.inside = true; });
+      mount.addEventListener('pointerleave', () => { if (dragging < 0) pointer.inside = false; });
+      mount.addEventListener('pointerdown', (e) => {
+        loc(e); pointer.inside = true;
+        const i = glyphAt(pointer.x, pointer.y);
+        if (i >= 0) {
+          dragging = i;
+          grab.x = pointer.x - glyphs[i].offset.x;
+          grab.y = pointer.y - glyphs[i].offset.y;
+          kicks.push({ i, at: pulse, v: word.size * 8 });
+        }
+      });
+      window.addEventListener('pointerup', () => { dragging = -1; });
+      new ResizeObserver(layout).observe(mount);
+      layout();
+      raf = requestAnimationFrame(tick);
+    })();
+  </script>
 </body>
 </html>
