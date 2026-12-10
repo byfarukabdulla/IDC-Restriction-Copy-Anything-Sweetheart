@@ -10,6 +10,7 @@
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-FFE600?style=for-the-badge&logo=googlechrome&logoColor=000000&labelColor=000000)](manifest.json)
 [![100% Local](https://img.shields.io/badge/Privacy-100%25_Local-A3E635?style=for-the-badge&labelColor=000000)](#-privacy--zero-tracking)
 [![Open Source](https://img.shields.io/badge/Open-Source-FF6B6B?style=for-the-badge&labelColor=000000)](https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart)
+[![License: MIT](https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge&labelColor=000000)](LICENSE)
 [![Ko-fi](https://img.shields.io/badge/Support-Donate-FFE600?style=for-the-badge&logo=ko-fi&logoColor=000000&labelColor=000000)](https://ko-fi.com/byfarukabdulla)
 
 </div>
@@ -85,6 +86,12 @@ content-main.js (MAIN world)
 ├── techtext.js         # Vanilla JS Canvas 2D TechText header
 └── icons/              # 16px, 48px, 128px extension icons
 ```
+
+---
+
+## 📄 License
+
+This project is open source under the [MIT License](LICENSE). Anyone is free to use, modify, and distribute it.
 
 ---
 
