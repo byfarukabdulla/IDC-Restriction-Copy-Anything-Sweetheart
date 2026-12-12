@@ -11,7 +11,6 @@
 [![100% Local](https://img.shields.io/badge/Privacy-100%25_Local-A3E635?style=for-the-badge&labelColor=000000)](#-privacy--zero-tracking)
 [![Open Source](https://img.shields.io/badge/Open-Source-FF6B6B?style=for-the-badge&labelColor=000000)](https://github.com/byfarukabdulla/IDC-Restriction-Copy-Anything-Sweetheart)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38BDF8?style=for-the-badge&labelColor=000000)](LICENSE)
-[![Ko-fi](https://img.shields.io/badge/Support-Donate-FFE600?style=for-the-badge&logo=ko-fi&logoColor=000000&labelColor=000000)](https://ko-fi.com/byfarukabdulla)
 
 </div>
 
@@ -96,10 +95,6 @@ This project is open source under the [MIT License](LICENSE). Anyone is free to 
 ---
 
 <div align="center">
-
-### ☕ Like It? Support the Project
-
-[![Donate on Ko-fi](https://img.shields.io/badge/☕_DONATE_ON_KO--FI-A3E635?style=for-the-badge&labelColor=000000)](https://ko-fi.com/byfarukabdulla)
 
 **Made by Faruk With Love ❤️**
 
